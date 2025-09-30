@@ -17,3 +17,5 @@ helm upgrade --cleanup-on-fail --install jhub-basic jupyterhub/jupyterhub \
 
 # Check deployment status
 kubectl get pods -n training-test-to-delete-later
+
+

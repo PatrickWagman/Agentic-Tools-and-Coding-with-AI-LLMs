@@ -1,0 +1,1 @@
+kubectl create sa gitlab -n <YOUR_NAMESPACE>
